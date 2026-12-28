@@ -5,10 +5,10 @@ An interactive Power BI dashboard analyzing 10,000 loan records to explore loan 
 
 ## 📊 Dashboard Preview
 
-### Dashboard View 1
-![Loan Portfolio Overview](ScreenShots/Screenshot%202026-10-11%20215949.png)
+### Loan Portfolio Overview
+![Loan Dashboard 1](ScreenShots/Screenshot%202026-10-11%20215949.png)
 
-### Dashboard View 2
+### Loan Product & Branch Analysis
 ![Loan Dashboard 2](ScreenShots/Screenshot%202026-10-11%20220109.png)
 
 ## 🎯 Objectives
